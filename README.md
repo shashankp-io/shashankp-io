@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Shashank 👋
 
-<!--
-**shashankp-io/shashankp-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building things with code and design. Currently exploring computer science, problem solving, and creative tech.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* CSE undergraduate at IIT (BHU) Varanasi 
+* Interested in software development, problem solving, and product design
+* Learning through building projects and exploring new technologies
+
+## 💻 Tech Stack
+
+Languages
+
+* C++
+* JavaScript
+* HTML
+* CSS
+
+Tools & Design
+
+* Git & GitHub
+* Figma
+* Adobe Photoshop
+
+## 📈 What I'm Doing
+
+* Practicing problem solving
+* Building beginner-friendly web projects
+* Learning how real-world software is built
+
+## 📂 Projects
+
+Some things you'll find here:
+
+* Web development projects
+* Small experiments and tools
+* Design explorations
+
+## 🌱 Currently Learning
+
+* Data Structures & Algorithms
+* JavaScript ecosystem
+* Better UI/UX design
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/shashankp-io
+* LinkedIn: www.linkedin.com/in/shashank-payyavula
+
+---
+
+*"Build. Break. Learn. Repeat."*
