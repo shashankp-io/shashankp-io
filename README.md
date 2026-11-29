@@ -4,7 +4,7 @@ I enjoy building things with code and design. Currently exploring computer scien
 
 ## 🚀 About Me
 
-* First-year CSE undergrad at IIT (BHU) Varanasi 
+ CSE undergrad at IIT (BHU) Varanasi 
 * Interested in software development, problem solving, and product design
 * Learning through building projects and exploring new technologies
 
